@@ -252,3 +252,4 @@ Contributions are welcome! Please open an issue or pull request if you find bugs
 This HAL builds on excellent work from the community:
 - [Microchip CryptoAuthLib](https://github.com/MicrochipTech/cryptoauthlib) - The cryptographic library that makes this all possible
 - [Raspberry Pi Pico SDK](https://github.com/raspberrypi/pico-sdk) - A comprehensive and well-designed embedded SDK
+- [Adafruit_CircuitPython_ATECC](https://github.com/adafruit/Adafruit_CircuitPython_ATECC) - a reference implementation of the ATECC by Adafruit, very helpful in the initial stages.
